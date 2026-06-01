@@ -1,0 +1,8 @@
+streamlit==1.45.0
+folium==0.19.5
+streamlit-folium==0.25.0
+requests==2.32.3
+openai==1.86.0
+python-tsp==0.5.0
+pydantic==2.11.4
+numpy==2.2.6
